@@ -1,0 +1,6 @@
+@import "tailwindcss";
+ /* index.css or globals.css */
+
+html {
+  font-size: 16px;
+}
